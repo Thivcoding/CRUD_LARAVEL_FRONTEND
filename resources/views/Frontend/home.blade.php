@@ -15,7 +15,7 @@
     <nav class="w-full h-[100px] sticky top-0 z-50 flex items-center justify-between px-6 lg:px-16 bg-white shadow">
 
         <!-- Logo & Menu -->
-        <div class="lg:w-[50%] h-full flex items-center justify-between">
+        <div class="lg:w-[50%] h-full flex items-center gap-32">
             <!-- Logo -->
             <a href="/" class="h-full">
                 <img src="https://i.pinimg.com/originals/4a/38/7b/4a387bda853bca3782d73234c786a150.png" 
@@ -69,7 +69,7 @@
                 </button>
 
                 <!-- User icon -->
-                <a href="#" class="hidden lg:block text-xl text-gray-600 hover:text-blue-500">
+                <a href="{{route('login')}}" class="hidden lg:block text-xl text-gray-600 hover:text-blue-500">
                     <i class="bi bi-person-circle"></i>
                 </a>
             </div>

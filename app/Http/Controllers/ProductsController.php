@@ -14,7 +14,6 @@ class ProductsController extends Controller
         $menu = [
             ['id'=>1,'name'=>'Home','url'=>'/'],
             ['id'=>2,'name'=>'Products','url'=>'/view-product'],
-            ['id'=>3,'name'=>'Add Product','url'=>'/show-form-add'],
         ];
 
         return view('Frontend.home', compact('products', 'menu'));
